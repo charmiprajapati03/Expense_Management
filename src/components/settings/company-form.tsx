@@ -21,6 +21,7 @@ import {
   FormItem,
   FormLabel,
   FormMessage,
+  FormDescription
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -86,14 +87,25 @@ export function CompanyForm() {
               render={({ field }) => (
                 <FormItem>
                   <FormLabel>Base Currency</FormLabel>
-                   <Select onValueChange={field.onChange} defaultValue={field.value} disabled={isReadOnly}>
-                      <FormControl>
-                          <SelectTrigger><SelectValue /></SelectTrigger>
-                      </FormControl>
-                      <SelectContent>
-                          {currencies.map(c => <SelectItem key={c} value={c}>{c}</SelectItem>)}
-                      </SelectContent>
+                  <Select 
+                    onValueChange={field.onChange} 
+                    value={field.value || undefined}  // <-- use value instead of defaultValue
+                    disabled={isReadOnly}
+                  >
+                    <SelectTrigger>
+                      <SelectValue placeholder="Select currency" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {currencies
+                        .filter(c => c && c.trim() !== "") // remove empty strings
+                        .map(c => (
+                          <SelectItem key={c} value={c}>
+                            {c}
+                          </SelectItem>
+                        ))}
+                    </SelectContent>
                   </Select>
+
                   <FormDescription>This is the default currency for your reports.</FormDescription>
                   <FormMessage />
                 </FormItem>

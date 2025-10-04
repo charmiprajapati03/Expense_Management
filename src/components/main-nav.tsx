@@ -27,7 +27,6 @@ const menuItems = [
   { href: '/expenses', label: 'Expenses', icon: Wallet },
   { href: '/reports', label: 'Reports', icon: BarChart3 },
   { href: '/settings', label: 'Settings', icon: Settings },
-  { href: '/admin', label: 'Admin Panel', icon: Shield, roles: ['Admin'] },
 ];
 
 export function MainNav() {

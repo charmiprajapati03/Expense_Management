@@ -114,4 +114,4 @@ export const expenseCategories = [
   "Other",
 ];
 
-export const currencies = ["USD", "EUR", "GBP", "JPY", "CAD", "AUD"];
+export const currencies = ["USD", "INR", "EUR", "GBP", "JPY", "CAD", "AUD"];
