@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## ExpenseEase - Smart Expense Management System
 **Team Name – दृष्टिCode (DrishtiCode)**
 
@@ -75,3 +76,10 @@ Bell icon displays unread notifications.
 
 ## 🌟 Outcome
 ExpenseEase simplifies company reimbursement management by combining automation, approval transparency, and OCR-powered efficiency — making expense tracking faster, smarter, and more reliable.
+=======
+# Firebase Studio
+
+This is a NextJS starter in Firebase Studio.
+
+To get started, take a look at src/app/page.tsx.
+>>>>>>> 319bc36 (Initial commit for Expense Management project)
